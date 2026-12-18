@@ -6,6 +6,14 @@ const STATUS = Object.freeze({
 
 const appCatalog = [
   {
+    title: "ヤドログ",
+    summary: "オカヤドカリとの毎日を記録。観察履歴・潜り日数・思い出の写真を一匹ずつ管理。",
+    status: STATUS.released,
+    image: "./apps/yadolog/assets/card.webp",
+    href: "https://apps.apple.com/us/app/%E3%83%A4%E3%83%89%E3%83%AD%E3%82%B0/id6816950502",
+    detailHref: "./apps/yadolog/",
+  },
+  {
     title: "ねことも！ポモドーロ",
     summary: "猫たちと一緒に集中時間を楽しむポモドーロタイマー",
     status: STATUS.released,
@@ -147,3 +155,4 @@ appCatalog.forEach((app) => {
 
   appsRoot.append(fragment);
 });
+
